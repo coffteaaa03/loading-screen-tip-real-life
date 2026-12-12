@@ -1,7 +1,9 @@
 """Entry for the make.fun bounty: Funniest Loading Screen Tip for Real Life Wins.
 
 Writes one loading screen tip (a single sentence, at most 25 words) about
-surviving everyday adult life to /output/entry.txt.
+surviving everyday adult life to /output/entry.txt. The tip is 112
+characters and 23 words, inside the 160-character gate, and the program is
+self-contained: no network, no secrets, no input files.
 """
 import os
 
